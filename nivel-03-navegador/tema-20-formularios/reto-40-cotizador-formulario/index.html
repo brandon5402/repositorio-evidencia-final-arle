@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cotizador desde formulario</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="contenedor">
+      <h1>Cotizador de servicios</h1>
+      <form id="cotizador">
+        <label for="plan">Plan</label>
+        <select id="plan" name="plan">
+          <option value="basico">Básico</option>
+          <option value="premium">Premium</option>
+        </select>
+
+        <label for="usuarios">Número de usuarios</label>
+        <input id="usuarios" name="usuarios" type="number" value="5" />
+
+        <label>
+          <input id="soporte" name="soporte" type="checkbox" />
+          Soporte premium
+        </label>
+
+        <label for="duracion">Duración (meses)</label>
+        <input id="duracion" name="duracion" type="number" value="1" />
+      </form>
+
+      <section id="resumen" class="resumen"></section>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>

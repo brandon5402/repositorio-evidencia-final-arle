@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selector de tema</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="contenedor">
+      <h1>Selector de tema visual</h1>
+      <div class="grupo-botones" role="group" aria-label="Temas disponibles">
+        <button data-tema="claro">Claro</button>
+        <button data-tema="oscuro">Oscuro</button>
+        <button data-tema="alto-contraste">Alto contraste</button>
+      </div>
+      <p id="tema-activo">Tema activo: claro</p>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #111827;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+body.tema-oscuro {
+  background: #111827;
+  color: #f9fafb;
+}
+
+body.tema-alto-contraste {
+  background: #000;
+  color: #ff0;
+}
+
+.contenedor {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  margin-right: 0.5rem;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+button[aria-pressed='true'] {
+  outline: 2px solid currentColor;
+}

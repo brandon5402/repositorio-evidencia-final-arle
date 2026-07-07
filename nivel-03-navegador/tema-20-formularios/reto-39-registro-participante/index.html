@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro de participante</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="contenedor">
+      <h1>Registro de participante</h1>
+      <form id="formulario" novalidate>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" />
+        <p class="error" data-error-for="nombre"></p>
+
+        <label for="correo">Correo</label>
+        <input id="correo" name="correo" type="email" />
+        <p class="error" data-error-for="correo"></p>
+
+        <label for="edad">Edad</label>
+        <input id="edad" name="edad" type="number" />
+        <p class="error" data-error-for="edad"></p>
+
+        <label>
+          <input id="terminos" name="terminos" type="checkbox" />
+          Acepto los términos
+        </label>
+        <p class="error" data-error-for="terminos"></p>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="resumen" class="exito"></p>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>

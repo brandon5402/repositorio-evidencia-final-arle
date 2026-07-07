@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  margin: 0;
+  color: #1f2937;
+}
+
+.contenedor {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+.lista {
+  display: grid;
+  gap: 1rem;
+}
+
+.tarjeta {
+  padding: 1rem;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta.alta { border-left: 6px solid #ef4444; }
+.tarjeta.media { border-left: 6px solid #f59e0b; }
+.tarjeta.baja { border-left: 6px solid #10b981; }
+
+.tarjeta.completada { opacity: 0.7; }
